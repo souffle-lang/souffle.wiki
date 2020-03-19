@@ -1,6 +1,13 @@
 # Testing
+
+## Regression Tests
+
+We use [autotest](https://ftp.gnu.org/old-gnu/Manuals/autoconf-2.57/html_chapter/autoconf_16.html) for executing a testsuite. The test suite is located in [souffle/tests](https://github.com/souffle-lang/souffle/blob/master/souffle/tests).
+
+
+
 ## Github
-All pull requests must be reviewed and approved before merging with main. The ideal pull requests contains only relevant commits with useful subjects (`Allow use of nested aggregates` vs `changes`).
+All pull requests must be reviewed and approved before merging with the main branch. The ideal pull request contains only relevant commits with useful subjects (`Allow use of nested aggregates` vs `changes`).
 
 Pull requests are merged rather than squashed to preserve commit history and to ensure due credit to contributors so it is helpful if the commit subjects are informative. Pull requests are also not rebased as occasionally there are separate branches being merged, so the merge is informative, but more often this is to make clear the extents of the block of new code forming the pull request.
 
