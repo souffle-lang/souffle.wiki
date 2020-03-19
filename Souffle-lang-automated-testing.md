@@ -4,7 +4,7 @@
 
 We use [autotest](https://ftp.gnu.org/old-gnu/Manuals/autoconf-2.57/html_chapter/autoconf_16.html) for executing a testsuite. The test suite is located in [souffle/tests](https://github.com/souffle-lang/souffle/tree/master/tests).
 
-The testscript ```testsuite`` is produced by the makefile file invoking
+The testscript ```testsuite``` is produced by the makefile file invoking
 ```
 make check
 ```
