@@ -7,6 +7,6 @@ The user manual and other information can be found on [Souffle's github.io page]
 
 * [Design Documentation](Internals)
 * [Build Documentation for Developers](build)
-* [Continuous integration and deployment](Souffle-lang-automated-testing)
+* [Testing, Continuous Integration, and Deployment](Souffle-lang-automated-testing)
 * [Making a new release](Release-process)
 * [Discussions](discussions)
