@@ -21,6 +21,11 @@ For example, knowing the test-number for a given test that runs a test program w
 ```
 souffle/tests/testsuite <testnumber>
 ```
+A test with its key can also be executed with 
+```
+tests/testsuite -k <testname>
+```
+
 
 If the test fails, you will find the logs in the director ```souffle/tests/testsuite.dir/<testnumber>```.
 In this directory, there will be a run script that you can use to re-run the test. It basically just calls ```souffle/tests/testsuite <testnumber>```.
