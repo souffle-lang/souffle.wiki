@@ -13,10 +13,24 @@ either in the main directory of souffle or in the tests directory.
 The testsuite script either runs all tests, individual tests or can list tests. 
 More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation).
 
+For example, knowing the test-number for a given test that runs a test program with a given environment (compiler/interpreter/parallel) can be executed as follows:
+
+```
+souffle/tests/testsuite <nr>
+```
+
+If something goes wrong with the test, you find the logs in the director ```souffle/tests/testsuite.dir/<nr>```.
+
+To obtain the list of tests with the configuration, use the command
+```
+souffle/test/testsuite --list
+```
+
 ### How to write regression tests
-TBD. Positive/Negative tests
+TBD. The directory structure of tests. Positive/Negative tests. The directory structure of a single test/naming convention for input/output/error files.
 
 ## Unit tests
+We have C++ unit tests in ```souffle/src/tests```. 
 TBD.
 
 ## Github
