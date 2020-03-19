@@ -11,7 +11,7 @@ make check
 either in the main directory of souffle or in the tests directory. 
 
 The testsuite script either runs all tests, individual tests or can list tests. 
-More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation)
+More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation).
 
 ### How to write regression tests
 TBD. Positive/Negative tests
