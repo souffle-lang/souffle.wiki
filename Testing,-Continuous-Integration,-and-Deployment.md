@@ -11,20 +11,46 @@ make check
 either in the main directory of souffle or in the tests directory. 
 
 The testsuite script either runs all tests, individual tests or can list tests. 
-More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation).
+More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation) and you obtain the help message with 
+```
+souffle/tests/testsuite -h
+```
 
 For example, knowing the test-number for a given test that runs a test program with a given environment (compiler/interpreter/parallel) can be executed as follows:
 
 ```
-souffle/tests/testsuite <nr>
+souffle/tests/testsuite <testnumber>
 ```
 
-If something goes wrong with the test, you find the logs in the director ```souffle/tests/testsuite.dir/<nr>```.
+If the test fails, you will find the logs in the director ```souffle/tests/testsuite.dir/<testnumber>```.
+In this directory, there will be a run script that you can use to re-run the test. It basically just calls ```souffle/tests/testsuite <testnumber>```.
 
 To obtain the list of tests with the configuration, use the command
 ```
 souffle/test/testsuite --list
 ```
+
+The command
+```
+souffle/tests/testsuite --recheck
+```
+reruns only the failed tests in the testsuite.
+
+If you want to run test ranges you can invoke ```testsuite``` as follows:
+```
+souffle/tests/testsuite 100-112 240 256-259 -d -j8 
+```
+where ```-j8`` means eight tests in parallel, and leave the results in the ```souffle/testsuite.dir/``` 
+if they pass (flag ```-d```).
+
+You can run tets via make using
+```
+TESTSUITEFLAGS=-j8 SOUFFLE_CATEGORY=Syntactic,Semantic SOUFFLE_CONFS='-j1,-c -j1' make check -j8
+```
+where ```SOUFFLE_CATEGORY/SOUFFLE_CONFS``` is used when building tests/testsuite.
+Note that running make check again with different environment variables does not rebuild testsuite - you need to first make clean. The environment variable ```TESTSUITEFLAGS``` is used to pass arguments to the script ```souffle/tests/testsuite```.
+
+
 
 ### How to write regression tests
 TBD. The directory structure of tests. Positive/Negative tests. The directory structure of a single test/naming convention for input/output/error files.
