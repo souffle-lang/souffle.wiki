@@ -2,9 +2,22 @@
 
 ## Regression Tests
 
-We use [autotest](https://ftp.gnu.org/old-gnu/Manuals/autoconf-2.57/html_chapter/autoconf_16.html) for executing a testsuite. The test suite is located in [souffle/tests](https://github.com/souffle-lang/souffle/blob/master/souffle/tests).
+We use [autotest](https://ftp.gnu.org/old-gnu/Manuals/autoconf-2.57/html_chapter/autoconf_16.html) for executing a testsuite. The test suite is located in [souffle/tests](https://github.com/souffle-lang/souffle/tree/master/tests).
 
+The testscript ```testsuite`` is produced by the makefile file invoking
+```
+make check
+```
+either in the main directory of souffle or in the tests directory. 
 
+The testsuite script either runs all tests, individual tests or can list tests. 
+More information on how to run tests with testsuite can be found [here](https://www.gnu.org/software/autoconf/manual/autoconf-2.67/html_node/testsuite-Invocation.html#testsuite-Invocation)
+
+### How to write regression tests
+TBD. Positive/Negative tests
+
+## Unit tests
+TBD.
 
 ## Github
 All pull requests must be reviewed and approved before merging with the main branch. The ideal pull request contains only relevant commits with useful subjects (`Allow use of nested aggregates` vs `changes`).
