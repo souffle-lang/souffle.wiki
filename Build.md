@@ -190,5 +190,13 @@ testsuite <case_nr>
 
 can be used.
 
+Alternatively, you can specify a test by name:
+
+```
+./testsuite -k <test-name>
+```
+
+For example: `./testsuite -k binary`
+
 # Style guide
 [Style guide](https://github.com/souffle-lang/souffle/wiki/Souffle-style-guide)
