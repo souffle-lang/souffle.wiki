@@ -45,7 +45,7 @@ If you want to run test ranges you can invoke ```testsuite``` as follows:
 ```
 souffle/tests/testsuite 100-112 240 256-259 -d -j8 
 ```
-where ```-j8`` means eight tests in parallel, and leave the results in the ```souffle/testsuite.dir/``` 
+where `-j8` means eight tests in parallel, and leave the results in the ```souffle/testsuite.dir/``` 
 if they pass (flag ```-d```).
 
 You can run tets via make using
