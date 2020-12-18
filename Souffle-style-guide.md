@@ -7,7 +7,7 @@ All header files are protected with `#pragma once`.
 
 Header files should include only required headers, and all headers needed. Do not assume that transitively included header files will always be transitively included. Note that a header file for a class that extends another can be assumed to already have any headers required for the interface.
 
-Use standard include order for readability and to avoid hidden dependencies: Related header, your project's .h files, other libraries' .h, C++ library, C library. Use C++ headers instead of their C counterparts (`cstddef` vs `studded.h`)
+Use standard include order for readability and to avoid hidden dependencies: Related header, your project's .h files, other libraries' .h, C++ library, C library. Use C++ headers instead of their C counterparts (`cstddef` vs `stddef.h`)
 
 Forward declarations should be used for non-system classes, where possible.
 
