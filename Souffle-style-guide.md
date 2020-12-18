@@ -12,7 +12,7 @@ Use standard include order for readability and to avoid hidden dependencies: Rel
 Forward declarations should be used for non-system classes, where possible.
 
 # Initialisation
-Initialisation all member variables. Do not instead rely on code accessing the variables in the intended manner.
+Initialise all member variables. Do not instead rely on code accessing the variables in the intended manner.
 
 # 64-bit portability
 Souffle specifically allows defining its default domain, `RamDomain`, as either 32 bit or 64 bit, and should remain agnostic. Do not rely on it being equivalent to an `int`.
