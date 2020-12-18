@@ -47,7 +47,8 @@ if (!condition) {
 // stuff
 ```
 rather than
-``` if (condition) {
+``` 
+if (condition) {
     // stuff
 }
 ```
