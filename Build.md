@@ -36,8 +36,10 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 
 ### Build for Docker Container
 
+For the testing, we use the `ubuntu:latest` distribution running in docker. For running the test, the following packages must be installed:
+
 ```
-apt-get doxygen clang-format autoconf automake bison build-essential clang doxygen flex g++ git libffi-dev libncurses5-dev libtool libsqlite3-dev make mcpp sqlite zlib1g-dev swig python3 python3-dev curl git default-jdk
+apt-get doxygen clang-format autoconf automake bison build-essential clang doxygen flex g++ git libffi-dev libncurses5-dev libtool libsqlite3-dev make mcpp sqlite zlib1g-dev swig python3 python3-dev curl git default-jdk graphviz
 ```
 
 ### MAC OS X Build
