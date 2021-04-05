@@ -17,7 +17,7 @@ To build and install Souffle, the following software must be installed:
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install autoconf automake bison build-essential doxygen flex g++ git libncurses5-dev libtool libsqlite3-dev make mcpp python sqlite zlib1g-dev
+sudo apt-get install autoconf automake bison build-essential doxygen flex g++ git libncurses5-dev libtool libsqlite3-dev make mcpp python sqlite zlib1g-dev libomp-dev
 ```
 If clang++ is used to build Soufflé, then the libomp-dev package may also be required if support of parallel execution is needed.
 ```
@@ -34,6 +34,11 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
  make
 ```
 
+### Build for Docker Container
+
+```
+apt-get doxygen clang-format autoconf automake bison build-essential clang doxygen flex g++ git libffi-dev libncurses5-dev libtool libsqlite3-dev make mcpp sqlite zlib1g-dev swig python3 python3-dev curl git default-jdk
+```
 
 ### MAC OS X Build
 
