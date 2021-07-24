@@ -96,7 +96,9 @@ Once a PR is successfully merged, a similar set of tests is run with more compre
 Code coverage results from the Jenkins tests are passed to [Codecov](https://codecov.io/gh/souffle-lang/souffle) for further evaluation.
 
 # Deployment
+
 ## Github
 When a release is made, packages will be built and added to the GitHub [Releases page](https://github.com/souffle-lang/souffle/releases/).
-## Bintray
-Builds from a successfully merged pull request will be added to the souffle-lang repositories on [BinTray](https://bintray.com/souffle-lang).
+
+## PackageCloudIO
+Builds from a successfully merged pull request will be added to the souffle-lang repositories on [PackageIO](https://packagecloud.io/souffle-lang/souffle).
