@@ -1,3 +1,5 @@
+This is an outdated document. We replaced automake/autoconf with cmake (cf. http://souffle-lang.github.io) 
+
 # Building and Installation of Soufflé
 
 These are some build notes for developers only. If you are a user, please use the [documentation](http://souffle-lang.github.io).
