@@ -1,3 +1,5 @@
+This is an outdated document. Please update!
+
 # Internals of Souffle
 
 This page contains a few notes about Souffle's internal software architecture as well as a description of the essential components contributing to the processing of an input Datalog program.
