@@ -193,7 +193,7 @@ We then copy the contents of our project into the `/souffle` directory of the Do
 COPY . .
 ```
 
-Finally, we specify the environment variables that will be used within the following `[entrypoint.sh](http://entrypoint.sh)` script.
+Finally, we specify the environment variables that will be used within the following `entrypoint.sh` script.
 
 - `DOMAIN_SIZE` should correspond to the architecture of the operating system. Accepted values are "64bit" or "32bit".
 - `PKG_EXTENSION` should correspond to the extension of the package that will be generated via `CMake`. Examples of values include ".deb" or ".rpm".
@@ -207,7 +207,7 @@ ENV PKG_CLOUD_OS_NAME "ubuntu/hirsute"
 ENTRYPOINT [".github/actions/create-package/entrypoint.sh"]
 ```
 
-## Explanation of `[entrypoint.sh](http://entrypoint.sh)`
+## Explanation of `entrypoint.sh`
 
 The `[entrypoint.sh](http://entrypoint.sh)` script that is run by the Dockerfile is shown below and is common to all Dockerfiles. The environment variables such as `DOMAIN_SIZE`, `PKG_EXTENSION` and `PKG_CLOUD_OS_NAME` specified in the Dockerfile above are all used in script as shown below. 
 
