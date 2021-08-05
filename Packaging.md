@@ -1,5 +1,3 @@
-# Documenting Souffle packaging
-
 # Packaging Souffle
 
 ## How it works
