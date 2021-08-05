@@ -1,5 +1,7 @@
 # Code Coverage
 
+The following is a brief explanation of the changes that were made in order to enable a Code Coverage report to be generated and then uploaded to CodeCov after the successful running of tests.
+
 ## Changes made to `CMakeLists.txt`
 
 The changes made to `CMakeLists.txt` to enable code coverage to run are as follows.
