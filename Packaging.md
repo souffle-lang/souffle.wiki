@@ -840,7 +840,7 @@ PACKAGECLOUD_TOKEN="$PACKAGE_CLOUD_API_KEY" package_cloud push souffle-lang/souf
 
 Currently, we are uploading packages to the `souffle-test` repository in the `souffle-lang` account.
 
-In order to change the repository we wish to upload packages to, first check that the package you wish to upload to exists.
+In order to change the repository we wish to upload packages to, first check that the repository you wish to upload to exists.
 
 At the time of writing the four repositories that currently exist on PackageCloud are:
 
