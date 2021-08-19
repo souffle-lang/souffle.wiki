@@ -1,6 +1,6 @@
 # Packaging Souffle
 
-This page serves as a reference point for the maintainer. If you just want to install Souffle, check https://souffle-lang.github.io/build
+This page serves as a reference point for the maintainers. If you just want to install Souffle, check https://souffle-lang.github.io/build.
 
 ## How it works
 
