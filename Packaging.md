@@ -680,7 +680,7 @@ To discover the operating system name and version combinations supported by Pack
 For example, to push a random package interactively via the `package_cloud` CLI tool, run the following command:
 
 ```bash
-PACKAGECLOUD_TOKEN=bc842a7458473bc90e3b010a1ae5a894ef06e639452d9dcc package_cloud push souffle-lang/souffle-test random-package.deb
+PACKAGECLOUD_TOKEN=<token> package_cloud push souffle-lang/souffle-test random-package.deb
 ```
 
 This would yield the following operating systems supported by PackageCloud:
