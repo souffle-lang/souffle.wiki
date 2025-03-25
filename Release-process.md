@@ -8,7 +8,7 @@ Draft a new release. Currently this is done by clicking on the 'Draft a new rele
 In the description section enter a list of the important changes. This list can be populated by searching through all pull requests made since the last release and adding all non-trivial fixes/changes. Be sure to document any user interface changes.
 
 ## Automation
-Once a release is made it will be tested on travis and distribution packages prepared. These are added to the [Releases page](https://github.com/souffle-lang/souffle/releases) for the new release, along with the GitHub-generated source release. The stable repositories on Bintray will also be updated with the new release package.
+Once a release is made it will be tested on travis and distribution packages prepared. These are added to the [Releases page](https://github.com/souffle-lang/souffle/releases) for the new release, along with the GitHub-generated source release.
 
 ## When to release
 ### Major versions
