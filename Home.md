@@ -3,7 +3,7 @@
 
 This is the wiki system of the Soufflé project for design and implementation concerns. 
 
-The user manual and other information can be found on [Souffle's github.io page](http://souffle-lang.org/docs/home/).
+The user manual and other information can be found on [Souffle's github.io page](https://souffle-lang.github.io/).
 
 * [Doxygen Output of Main Branch](http://souffle-lang.github.io/souffle)
 * [Design Documentation](Internals)
